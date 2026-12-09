@@ -1,20 +1,20 @@
 {
-  "name": "habluetooth",
-  "package": "habluetooth",
-  "version": "1.0.0",
-  "title": "مكتبة habluetooth — مكتبة habluetooth للغة APL للغة APL",
-  "description": "مكتبة habluetooth للغة APL. كلمات عربية للغة APL تلف حزمة habluetooth.",
-  "entry": "habluetooth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "habluetooth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "habluetooth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-habluetooth"
+ "name": "habluetooth",
+ "package": "habluetooth",
+ "version": "1.0.0",
+ "title": "مكتبة habluetooth للغة APL",
+ "description": "مكتبة habluetooth للغة APL. كلمات عربية للغة APL تلف حزمة habluetooth.",
+ "entry": "habluetooth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "habluetooth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "habluetooth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-habluetooth"
 }
