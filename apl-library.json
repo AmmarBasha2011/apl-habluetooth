@@ -3,7 +3,7 @@
  "package": "habluetooth",
  "version": "1.0.0",
  "title": "مكتبة habluetooth للغة APL",
- "description": "مكتبة habluetooth للغة APL. كلمات عربية للغة APL تلف حزمة habluetooth.",
+ "description": "بلوتوث عالي التوفّر بأسماء عربية: إعداد الماسحات وتشخيصها.",
  "entry": "habluetooth_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
